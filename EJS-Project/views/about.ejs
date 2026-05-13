@@ -1,0 +1,27 @@
+<%- include('header')  %>
+        <div class="row mb-5">
+        <div class="col-6">
+            <h4><%= title %></h4>
+
+            <table class="table">
+         <% items.forEach( item => { %>
+        <tr>
+            <td><%= item.name _%></td>
+            <td><%= item.age _%></td>
+            <td><%= item.city _%></td>
+        </tr>
+         <% }) %>
+    </table>
+
+            <!-- <form action="/submit" method="POST">
+            Enter Name: <input type="text" name="myname">
+            <br><br>
+            <input type="submit">
+            </form> -->
+        </div>
+        <div class="col-6">
+        <img src="Images/PhotoSakshi.jpg" alt="">
+        </div>
+        </div>
+
+<%- include('footer')  %>
