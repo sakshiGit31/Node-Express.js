@@ -1,6 +1,6 @@
 // const mongoose = require("mongoose")
 import mongoose from "mongoose"
-import mongoosePaginate from "mongoose"
+import mongoosePaginate from "mongoose-paginate-v2"
 const contactSchema = mongoose.Schema({
     first_name:{
         type: String
@@ -19,8 +19,8 @@ const contactSchema = mongoose.Schema({
     }
 })
 
-contactSchema.plugin()
+contactSchema.plugin(mongoosePaginate)
 
 const contact = mongoose.model("Contact", contactSchema)
 
-export default Contact;
+export default contact;

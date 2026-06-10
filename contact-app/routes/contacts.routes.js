@@ -13,13 +13,13 @@ import {
 
 
 //Routes
-router.get('/', getContacts)
-router.get('/show-contact/:id', getContact)
-router.get('/add-contact', addContactPage)
-router.post('/add-contact', addContact)
-router.get('/update-contact/:id', updateContactPage)
-router.post('/update-contact/:id', updateContact)
-router.get('/delete-contact/:id', deleteContact)
+router.get('/', getContacts) // ye wala route home page ko open karega jisme sare contacts show honge
+router.get('/show-contact/:id', getContact) // ye wala route show-contact page ko open karega jisme contact ka details show hoga
+router.get('/add-contact', addContactPage)  // ye wala route add-contact page ko open karega 
+router.post('/add-contact', addContact) //ye wala route add-contact page se data leke database me store karega
+router.get('/update-contact/:id', updateContactPage) 
+router.post('/update-contact/:id', updateContact) // ye wala route update-contact page se data leke database me update karega
+router.get('/delete-contact/:id', deleteContact) 
 
 export default router
 // module.exports = router ;
